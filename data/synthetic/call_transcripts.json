@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CALL-001",
+    "account_id": "ACC-001",
+    "call_date": "2026-12-19",
+    "call_type": "qbr",
+    "title": "Vertex Cloud Systems Q4 Executive Business Review",
+    "participants": ["Rachel Alvarez (SVP of Revenue)", "Liam Chen (Director of RevOps)", "Elena Vance (CSM)"],
+    "transcript_text": "Rachel Alvarez: This quarter has been a huge win for our North America SDR org — the AI dialer and coaching agent are saving 12 hours per rep every week.\nLiam Chen: We are burning through our credits faster than planned and hit 97% of our monthly credit quota this week.\nRachel Alvarez: Budget is approved for Q1 expansion. We want to roll out to EMEA with 40 additional seats and pilot the pipeline agent.\nElena Vance: Fantastic momentum. Next step, I'll loop in Hannah Sterling and share pricing for an upgrade to the 500K AI credit tier by Friday."
+  },
+  {
+    "id": "CALL-002",
+    "account_id": "ACC-002",
+    "call_date": "2026-12-18",
+    "call_type": "expansion_discovery",
+    "title": "Helios BioLabs AI Credit Tier & Coaching Agent Expansion",
+    "participants": ["Dr. David Okafor (VP Commercial Operations)", "Sofia Morales (Head of Sales Enablement)", "Elena Vance (CSM)"],
+    "transcript_text": "Dr. David Okafor: Our commercial reps love the AI dialer workflows and strong adoption is driving real ROI across outbound prospecting.\nSofia Morales: We are approaching our credit cap at 93% utilization and want to add more seats for our clinical partnerships team.\nDr. David Okafor: We are also interested in piloting the coaching agent in Q1 if you can send over a proposal.\nElena Vance: Great news. Action item: we will put together a combined coaching agent and credit pack upgrade proposal by next week."
+  },
+  {
+    "id": "CALL-003",
+    "account_id": "ACC-003",
+    "call_date": "2026-12-20",
+    "call_type": "escalation",
+    "title": "Northstar Logistics Urgent P1 Sync Incident & Renewal Review",
+    "participants": ["Greg Halvorsen (VP of Sales)", "Tessa Nguyen (Sales Operations Manager)", "Elena Vance (CSM)"],
+    "transcript_text": "Greg Halvorsen: I am really frustrated — we have two open P1 incident tickets on the AI dialer CRM sync that have been blocked for 5 days.\nTessa Nguyen: Usage is down 30% week-over-week because reps aren't logging in while call dispositions are still broken.\nGreg Halvorsen: Our renewal is January 12 and if this outage isn't resolved immediately we are evaluating competitors and may not renew.\nElena Vance: I completely understand how unacceptable this is. Next step: I am escalating directly to engineering leadership and will schedule a daily war-room check-in by end of week."
+  },
+  {
+    "id": "CALL-004",
+    "account_id": "ACC-004",
+    "call_date": "2026-12-17",
+    "call_type": "checkin",
+    "title": "Cobalt Financial Group Bi-Weekly CS Check-In",
+    "participants": ["Claire Bennett (RevOps Manager)", "Noah Gallagher (Admin)", "Elena Vance (CSM)"],
+    "transcript_text": "Claire Bennett: Core workspace and coaching agent usage is steady across our core team, around 70% seat utilization.\nNoah Gallagher: Our former VP left the company during last month's reorg, so we haven't had an executive sponsor attend reviews yet.\nClaire Bennett: We should introduce our new VP of Sales once they finish onboarding next month so renewal approval goes smoothly.\nElena Vance: Sounds good. Action item: I'll send a concise ROI summary deck you can forward and schedule an intro call."
+  },
+  {
+    "id": "CALL-005",
+    "account_id": "ACC-005",
+    "call_date": "2026-12-18",
+    "call_type": "qbr",
+    "title": "Aether Robotics Executive QBR & Forecast Agent Review",
+    "participants": ["Kenji Takahashi (Chief Revenue Officer)", "Lauren Brooks (Director of GTM Systems)", "Marcus Thorne (CSM)"],
+    "transcript_text": "Kenji Takahashi: Pipeline agent forecast accuracy exceeded our internal benchmark this quarter — thrilled with the executive visibility.\nLauren Brooks: AI credit consumption jumped 15% week-over-week and we are at 93% of our monthly credit quota.\nKenji Takahashi: We are expanding into 30 new team seats in APAC and want pricing for an upgrade to add the coaching agent add-on.\nMarcus Thorne: Exciting growth. Next step: I'll send the multi-year expansion options and loop in Hannah Sterling by Friday."
+  },
+  {
+    "id": "CALL-006",
+    "account_id": "ACC-006",
+    "call_date": "2026-12-19",
+    "call_type": "expansion_discovery",
+    "title": "Redwood HealthTech Credit Overage & Coaching Discovery",
+    "participants": ["Audrey Lin (VP of Growth)", "Benny Ortiz (SDR Manager)", "Priya Nair (CSM)"],
+    "transcript_text": "Audrey Lin: Our SDR pod is seeing impressive connect rates with the AI dialer — easily a huge win for pipeline creation.\nBenny Ortiz: We hit 93% of our monthly credits this week and are adding more seats in January for six new BDRs.\nAudrey Lin: Please schedule a demo of the coaching agent and send pricing for an upgrade to the next AI credit tier.\nPriya Nair: Will do! Action item: I will loop in Carlos Mendez and send over a tailored expansion proposal by next week."
+  },
+  {
+    "id": "CALL-007",
+    "account_id": "ACC-008",
+    "call_date": "2026-12-19",
+    "call_type": "escalation",
+    "title": "SignalForge Security Adoption Drop & Support Escalation",
+    "participants": ["Victor Solis (VP of Revenue Operations)", "Kira Novak (Enablement Manager)", "Priya Nair (CSM)"],
+    "transcript_text": "Victor Solis: We are concerned about two unresolved P1 incidents affecting coaching agent transcripts and AI dialer webhook latency.\nKira Novak: Because of the production issue, adoption has dropped sharply and reps stopped using the coaching module this week.\nVictor Solis: With renewal in February, it is hard to justify our current spend unless stability improves — we may have to reduce seats.\nPriya Nair: Thank you for being direct. Next step: I will escalate both P1 tickets with support engineering and follow up tomorrow with a recovery timeline."
+  },
+  {
+    "id": "CALL-008",
+    "account_id": "ACC-010",
+    "call_date": "2026-12-18",
+    "call_type": "checkin",
+    "title": "PulseGrid Energy Monthly Value Check-In",
+    "participants": ["Amara Mensah (Head of Sales)", "Cole Adams (BDR Team Lead)", "Devon Brooks (CSM)"],
+    "transcript_text": "Amara Mensah: The team is happy with core workspace and AI dialer performance — steady call volume and good reliability.\nCole Adams: Seat adoption is strong at 83% and our credit burn is comfortably on track at 72% of quota.\nDevon Brooks: Glad to hear it. Next step: I'll share our Q1 enablement playbook before our next monthly check-in."
+  },
+  {
+    "id": "CALL-009",
+    "account_id": "ACC-012",
+    "call_date": "2026-12-16",
+    "call_type": "checkin",
+    "title": "Brightline Staffing Renewal Check-In",
+    "participants": ["Megan Foster (Recruiting Operations Lead)", "Devon Brooks (CSM)"],
+    "transcript_text": "Megan Foster: Honestly our champion left last month and we are facing a budget cut across recruiting tools.\nMegan Foster: Low adoption is a big concern — only six reps are active and usage is down nearly 30%, so leadership is viewing this as shelfware.\nMegan Foster: Unless we can prove quick value in January, leadership is talking about cancellation and switching to a cheaper tool.\nDevon Brooks: I hear you. Action item: let's schedule a targeted re-onboarding workshop with your recruiting leads by next week."
+  }
+]

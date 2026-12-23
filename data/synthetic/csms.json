@@ -1,0 +1,90 @@
+[
+  {
+    "id": "csm_01",
+    "name": "Elena Vance",
+    "email": "elena.vance@retentionsignal.example",
+    "role": "csm",
+    "segment": "enterprise",
+    "hubspot_owner_id": "hs_owner_csm_01",
+    "max_capacity_units": 100.0,
+    "max_arr_usd": 1500000,
+    "active": 1
+  },
+  {
+    "id": "csm_02",
+    "name": "Marcus Thorne",
+    "email": "marcus.thorne@retentionsignal.example",
+    "role": "csm",
+    "segment": "enterprise",
+    "hubspot_owner_id": "hs_owner_csm_02",
+    "max_capacity_units": 100.0,
+    "max_arr_usd": 1500000,
+    "active": 1
+  },
+  {
+    "id": "csm_03",
+    "name": "Priya Nair",
+    "email": "priya.nair@retentionsignal.example",
+    "role": "csm",
+    "segment": "mid_market",
+    "hubspot_owner_id": "hs_owner_csm_03",
+    "max_capacity_units": 100.0,
+    "max_arr_usd": 1000000,
+    "active": 1
+  },
+  {
+    "id": "csm_04",
+    "name": "Devon Brooks",
+    "email": "devon.brooks@retentionsignal.example",
+    "role": "csm",
+    "segment": "all",
+    "hubspot_owner_id": "hs_owner_csm_04",
+    "max_capacity_units": 100.0,
+    "max_arr_usd": 900000,
+    "active": 1
+  },
+  {
+    "id": "ae_01",
+    "name": "Hannah Sterling",
+    "email": "hannah.sterling@retentionsignal.example",
+    "role": "ae",
+    "segment": "enterprise",
+    "hubspot_owner_id": "hs_owner_ae_01",
+    "max_capacity_units": 100.0,
+    "max_arr_usd": 3000000,
+    "active": 1
+  },
+  {
+    "id": "ae_02",
+    "name": "Carlos Mendez",
+    "email": "carlos.mendez@retentionsignal.example",
+    "role": "ae",
+    "segment": "mid_market",
+    "hubspot_owner_id": "hs_owner_ae_02",
+    "max_capacity_units": 100.0,
+    "max_arr_usd": 2000000,
+    "active": 1
+  },
+  {
+    "id": "ae_03",
+    "name": "Zoe Kim",
+    "email": "zoe.kim@retentionsignal.example",
+    "role": "ae",
+    "segment": "growth",
+    "hubspot_owner_id": "hs_owner_ae_03",
+    "max_capacity_units": 100.0,
+    "max_arr_usd": 1200000,
+    "active": 1
+  },
+  {
+    "id": "leader_01",
+    "name": "Jordan Ellis",
+    "email": "jordan.ellis@retentionsignal.example",
+    "role": "cs_leader",
+    "segment": "all",
+    "hubspot_owner_id": "hs_owner_leader_01",
+    "max_capacity_units": 100.0,
+    "max_arr_usd": 5000000,
+    "active": 1
+  }
+]

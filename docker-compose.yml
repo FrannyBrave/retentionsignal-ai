@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8011:8011"
+    environment:
+      - DEMO_MODE=true
+  ui:
+    build: .
+    command: ["streamlit", "run", "ui/streamlit_app.py", "--server.port=8502", "--server.address=0.0.0.0"]
+    ports:
+      - "8502:8502"
+    environment:
+      - RETENTIONSIGNAL_API_URL=http://api:8011
+    depends_on:
+      - api

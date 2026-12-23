@@ -1,0 +1,49 @@
+[
+  {"account_id": "ACC-001", "snapshot_date": "2026-12-08", "active_seats": 106, "agent_runs": 18200, "agent_features_used": 9, "agent_features_total": 10, "credits_consumed": 190000, "open_p1_tickets": 0, "nps_score": 68},
+  {"account_id": "ACC-001", "snapshot_date": "2026-12-15", "active_seats": 110, "agent_runs": 20400, "agent_features_used": 9, "agent_features_total": 10, "credits_consumed": 212000, "open_p1_tickets": 0, "nps_score": 70},
+  {"account_id": "ACC-001", "snapshot_date": "2026-12-22", "active_seats": 115, "agent_runs": 23800, "agent_features_used": 10, "agent_features_total": 10, "credits_consumed": 244000, "open_p1_tickets": 0, "nps_score": 74},
+
+  {"account_id": "ACC-002", "snapshot_date": "2026-12-08", "active_seats": 78, "agent_runs": 11800, "agent_features_used": 8, "agent_features_total": 10, "credits_consumed": 132000, "open_p1_tickets": 0, "nps_score": 60},
+  {"account_id": "ACC-002", "snapshot_date": "2026-12-15", "active_seats": 82, "agent_runs": 13400, "agent_features_used": 8, "agent_features_total": 10, "credits_consumed": 146000, "open_p1_tickets": 0, "nps_score": 64},
+  {"account_id": "ACC-002", "snapshot_date": "2026-12-22", "active_seats": 87, "agent_runs": 15900, "agent_features_used": 9, "agent_features_total": 10, "credits_consumed": 168000, "open_p1_tickets": 0, "nps_score": 66},
+
+  {"account_id": "ACC-003", "snapshot_date": "2026-12-08", "active_seats": 56, "agent_runs": 7200, "agent_features_used": 5, "agent_features_total": 10, "credits_consumed": 86000, "open_p1_tickets": 1, "nps_score": 12},
+  {"account_id": "ACC-003", "snapshot_date": "2026-12-15", "active_seats": 46, "agent_runs": 5400, "agent_features_used": 4, "agent_features_total": 10, "credits_consumed": 68000, "open_p1_tickets": 2, "nps_score": -10},
+  {"account_id": "ACC-003", "snapshot_date": "2026-12-22", "active_seats": 34, "agent_runs": 3600, "agent_features_used": 4, "agent_features_total": 10, "credits_consumed": 48000, "open_p1_tickets": 2, "nps_score": -24},
+
+  {"account_id": "ACC-004", "snapshot_date": "2026-12-08", "active_seats": 54, "agent_runs": 6400, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 94000, "open_p1_tickets": 0, "nps_score": 28},
+  {"account_id": "ACC-004", "snapshot_date": "2026-12-15", "active_seats": 55, "agent_runs": 6600, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 96000, "open_p1_tickets": 0, "nps_score": 30},
+  {"account_id": "ACC-004", "snapshot_date": "2026-12-22", "active_seats": 56, "agent_runs": 6700, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 97500, "open_p1_tickets": 0, "nps_score": 32},
+
+  {"account_id": "ACC-005", "snapshot_date": "2026-12-08", "active_seats": 76, "agent_runs": 14100, "agent_features_used": 8, "agent_features_total": 10, "credits_consumed": 145000, "open_p1_tickets": 0, "nps_score": 65},
+  {"account_id": "ACC-005", "snapshot_date": "2026-12-15", "active_seats": 80, "agent_runs": 15800, "agent_features_used": 9, "agent_features_total": 10, "credits_consumed": 162000, "open_p1_tickets": 0, "nps_score": 68},
+  {"account_id": "ACC-005", "snapshot_date": "2026-12-22", "active_seats": 84, "agent_runs": 18400, "agent_features_used": 9, "agent_features_total": 10, "credits_consumed": 186000, "open_p1_tickets": 0, "nps_score": 72},
+
+  {"account_id": "ACC-006", "snapshot_date": "2026-12-08", "active_seats": 46, "agent_runs": 8100, "agent_features_used": 8, "agent_features_total": 10, "credits_consumed": 74000, "open_p1_tickets": 0, "nps_score": 58},
+  {"account_id": "ACC-006", "snapshot_date": "2026-12-15", "active_seats": 48, "agent_runs": 8900, "agent_features_used": 8, "agent_features_total": 10, "credits_consumed": 81000, "open_p1_tickets": 0, "nps_score": 62},
+  {"account_id": "ACC-006", "snapshot_date": "2026-12-22", "active_seats": 51, "agent_runs": 10500, "agent_features_used": 9, "agent_features_total": 10, "credits_consumed": 93000, "open_p1_tickets": 0, "nps_score": 66},
+
+  {"account_id": "ACC-007", "snapshot_date": "2026-12-08", "active_seats": 33, "agent_runs": 3900, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 52000, "open_p1_tickets": 0, "nps_score": 22},
+  {"account_id": "ACC-007", "snapshot_date": "2026-12-15", "active_seats": 32, "agent_runs": 3850, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 51000, "open_p1_tickets": 0, "nps_score": 20},
+  {"account_id": "ACC-007", "snapshot_date": "2026-12-22", "active_seats": 32, "agent_runs": 3900, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 50000, "open_p1_tickets": 0, "nps_score": 22},
+
+  {"account_id": "ACC-008", "snapshot_date": "2026-12-08", "active_seats": 44, "agent_runs": 6200, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 78000, "open_p1_tickets": 0, "nps_score": 18},
+  {"account_id": "ACC-008", "snapshot_date": "2026-12-15", "active_seats": 36, "agent_runs": 4600, "agent_features_used": 5, "agent_features_total": 10, "credits_consumed": 62000, "open_p1_tickets": 1, "nps_score": 0},
+  {"account_id": "ACC-008", "snapshot_date": "2026-12-22", "active_seats": 26, "agent_runs": 2800, "agent_features_used": 4, "agent_features_total": 10, "credits_consumed": 42000, "open_p1_tickets": 2, "nps_score": -18},
+
+  {"account_id": "ACC-009", "snapshot_date": "2026-12-08", "active_seats": 30, "agent_runs": 4100, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 46000, "open_p1_tickets": 0, "nps_score": 34},
+  {"account_id": "ACC-009", "snapshot_date": "2026-12-15", "active_seats": 31, "agent_runs": 4250, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 48000, "open_p1_tickets": 0, "nps_score": 35},
+  {"account_id": "ACC-009", "snapshot_date": "2026-12-22", "active_seats": 31, "agent_runs": 4400, "agent_features_used": 6, "agent_features_total": 10, "credits_consumed": 49500, "open_p1_tickets": 0, "nps_score": 36},
+
+  {"account_id": "ACC-010", "snapshot_date": "2026-12-08", "active_seats": 24, "agent_runs": 3400, "agent_features_used": 7, "agent_features_total": 10, "credits_consumed": 34000, "open_p1_tickets": 0, "nps_score": 52},
+  {"account_id": "ACC-010", "snapshot_date": "2026-12-15", "active_seats": 24, "agent_runs": 3500, "agent_features_used": 8, "agent_features_total": 10, "credits_consumed": 35000, "open_p1_tickets": 0, "nps_score": 54},
+  {"account_id": "ACC-010", "snapshot_date": "2026-12-22", "active_seats": 25, "agent_runs": 3650, "agent_features_used": 8, "agent_features_total": 10, "credits_consumed": 36000, "open_p1_tickets": 0, "nps_score": 55},
+
+  {"account_id": "ACC-011", "snapshot_date": "2026-12-08", "active_seats": 16, "agent_runs": 1950, "agent_features_used": 5, "agent_features_total": 10, "credits_consumed": 23000, "open_p1_tickets": 0, "nps_score": 25},
+  {"account_id": "ACC-011", "snapshot_date": "2026-12-15", "active_seats": 15, "agent_runs": 1820, "agent_features_used": 5, "agent_features_total": 10, "credits_consumed": 21500, "open_p1_tickets": 0, "nps_score": 22},
+  {"account_id": "ACC-011", "snapshot_date": "2026-12-22", "active_seats": 15, "agent_runs": 1780, "agent_features_used": 5, "agent_features_total": 10, "credits_consumed": 21000, "open_p1_tickets": 0, "nps_score": 22},
+
+  {"account_id": "ACC-012", "snapshot_date": "2026-12-08", "active_seats": 11, "agent_runs": 1150, "agent_features_used": 4, "agent_features_total": 10, "credits_consumed": 13500, "open_p1_tickets": 0, "nps_score": -5},
+  {"account_id": "ACC-012", "snapshot_date": "2026-12-15", "active_seats": 9, "agent_runs": 850, "agent_features_used": 3, "agent_features_total": 10, "credits_consumed": 10500, "open_p1_tickets": 1, "nps_score": -15},
+  {"account_id": "ACC-012", "snapshot_date": "2026-12-22", "active_seats": 6, "agent_runs": 520, "agent_features_used": 3, "agent_features_total": 10, "credits_consumed": 7400, "open_p1_tickets": 1, "nps_score": -28}
+]

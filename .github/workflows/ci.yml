@@ -1,0 +1,49 @@
+name: RetentionSignal CI
+
+on:
+  push:
+    branches: [main, feat/*]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint-test-and-load:
+    name: Lint, Pytest, Data Quality & Webhook Gate
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+
+      - name: Lint with Ruff
+        run: ruff check app mcp_server ui scripts tests
+
+      - name: Run full pytest suite (SQL health, data quality, routing, HubSpot, MCP, API)
+        run: pytest
+
+      - name: Run concurrent HMAC webhook load & idempotency gate
+        run: >
+          python scripts/load_test_webhooks.py
+          --in-process
+          --total-requests 200
+          --concurrency 25
+          --duplicate-ratio 0.25
+          --invalid-sig-ratio 0.10
+          --check-gates

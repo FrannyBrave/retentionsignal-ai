@@ -1,0 +1,40 @@
+[
+  {"id": "CON-001", "account_id": "ACC-001", "name": "Rachel Alvarez", "email": "rachel.alvarez@vertexcloud.example", "title": "SVP of Revenue", "persona_role": "exec_sponsor", "last_engaged_date": "2026-12-19", "hubspot_contact_id": "200001001"},
+  {"id": "CON-002", "account_id": "ACC-001", "name": "Liam Chen", "email": "liam.chen@vertexcloud.example", "title": "Director of RevOps", "persona_role": "champion", "last_engaged_date": "2026-12-21", "hubspot_contact_id": "200001002"},
+  {"id": "CON-003", "account_id": "ACC-001", "name": "Maya Patel", "email": "maya.patel@vertexcloud.example", "title": "Sales Systems Admin", "persona_role": "admin", "last_engaged_date": "2026-12-22", "hubspot_contact_id": "200001003"},
+
+  {"id": "CON-004", "account_id": "ACC-002", "name": "Dr. David Okafor", "email": "david.okafor@heliosbiolabs.example", "title": "VP Commercial Operations", "persona_role": "exec_sponsor", "last_engaged_date": "2026-12-18", "hubspot_contact_id": "200001004"},
+  {"id": "CON-005", "account_id": "ACC-002", "name": "Sofia Morales", "email": "sofia.morales@heliosbiolabs.example", "title": "Head of Sales Enablement", "persona_role": "champion", "last_engaged_date": "2026-12-20", "hubspot_contact_id": "200001005"},
+  {"id": "CON-006", "account_id": "ACC-002", "name": "Owen Becker", "email": "owen.becker@heliosbiolabs.example", "title": "CRM Administrator", "persona_role": "admin", "last_engaged_date": "2026-12-19", "hubspot_contact_id": "200001006"},
+
+  {"id": "CON-007", "account_id": "ACC-003", "name": "Greg Halvorsen", "email": "greg.halvorsen@northstarlogistics.example", "title": "VP of Sales", "persona_role": "exec_sponsor", "last_engaged_date": "2026-12-20", "hubspot_contact_id": "200001007"},
+  {"id": "CON-008", "account_id": "ACC-003", "name": "Tessa Nguyen", "email": "tessa.nguyen@northstarlogistics.example", "title": "Sales Operations Manager", "persona_role": "admin", "last_engaged_date": "2026-12-20", "hubspot_contact_id": "200001008"},
+
+  {"id": "CON-009", "account_id": "ACC-004", "name": "Claire Bennett", "email": "claire.bennett@cobaltfin.example", "title": "RevOps Manager", "persona_role": "champion", "last_engaged_date": "2026-12-17", "hubspot_contact_id": "200001009"},
+  {"id": "CON-010", "account_id": "ACC-004", "name": "Noah Gallagher", "email": "noah.gallagher@cobaltfin.example", "title": "Salesforce & HubSpot Admin", "persona_role": "admin", "last_engaged_date": "2026-12-18", "hubspot_contact_id": "200001010"},
+
+  {"id": "CON-011", "account_id": "ACC-005", "name": "Kenji Takahashi", "email": "kenji.takahashi@aetherrobotics.example", "title": "Chief Revenue Officer", "persona_role": "exec_sponsor", "last_engaged_date": "2026-12-18", "hubspot_contact_id": "200001011"},
+  {"id": "CON-012", "account_id": "ACC-005", "name": "Lauren Brooks", "email": "lauren.brooks@aetherrobotics.example", "title": "Director of GTM Systems", "persona_role": "champion", "last_engaged_date": "2026-12-21", "hubspot_contact_id": "200001012"},
+  {"id": "CON-013", "account_id": "ACC-005", "name": "Samir Rao", "email": "samir.rao@aetherrobotics.example", "title": "GTM Engineer", "persona_role": "admin", "last_engaged_date": "2026-12-21", "hubspot_contact_id": "200001013"},
+
+  {"id": "CON-014", "account_id": "ACC-006", "name": "Audrey Lin", "email": "audrey.lin@redwoodhealthtech.example", "title": "VP of Growth", "persona_role": "exec_sponsor", "last_engaged_date": "2026-12-19", "hubspot_contact_id": "200001014"},
+  {"id": "CON-015", "account_id": "ACC-006", "name": "Benny Ortiz", "email": "benny.ortiz@redwoodhealthtech.example", "title": "SDR Manager", "persona_role": "champion", "last_engaged_date": "2026-12-21", "hubspot_contact_id": "200001015"},
+  {"id": "CON-016", "account_id": "ACC-006", "name": "Hannah Wu", "email": "hannah.wu@redwoodhealthtech.example", "title": "RevOps Specialist", "persona_role": "admin", "last_engaged_date": "2026-12-20", "hubspot_contact_id": "200001016"},
+
+  {"id": "CON-017", "account_id": "ACC-007", "name": "Derek Simmons", "email": "derek.simmons@meridianfreight.example", "title": "Sales Operations Lead", "persona_role": "champion", "last_engaged_date": "2026-12-16", "hubspot_contact_id": "200001017"},
+  {"id": "CON-018", "account_id": "ACC-007", "name": "Gina Rossi", "email": "gina.rossi@meridianfreight.example", "title": "Team Lead", "persona_role": "power_user", "last_engaged_date": "2026-12-15", "hubspot_contact_id": "200001018"},
+
+  {"id": "CON-019", "account_id": "ACC-008", "name": "Victor Solis", "email": "victor.solis@signalforge.example", "title": "VP of Revenue Operations", "persona_role": "exec_sponsor", "last_engaged_date": "2026-12-19", "hubspot_contact_id": "200001019"},
+  {"id": "CON-020", "account_id": "ACC-008", "name": "Kira Novak", "email": "kira.novak@signalforge.example", "title": "Enablement Manager", "persona_role": "admin", "last_engaged_date": "2026-12-18", "hubspot_contact_id": "200001020"},
+
+  {"id": "CON-021", "account_id": "ACC-009", "name": "Natalie Cho", "email": "natalie.cho@lumenretail.example", "title": "VP of Commercial Strategy", "persona_role": "exec_sponsor", "last_engaged_date": "2026-12-14", "hubspot_contact_id": "200001021"},
+  {"id": "CON-022", "account_id": "ACC-009", "name": "Evan Parker", "email": "evan.parker@lumenretail.example", "title": "Analytics Operations Manager", "persona_role": "champion", "last_engaged_date": "2026-12-16", "hubspot_contact_id": "200001022"},
+
+  {"id": "CON-023", "account_id": "ACC-010", "name": "Amara Mensah", "email": "amara.mensah@pulsegrid.example", "title": "Head of Sales", "persona_role": "exec_sponsor", "last_engaged_date": "2026-12-18", "hubspot_contact_id": "200001023"},
+  {"id": "CON-024", "account_id": "ACC-010", "name": "Cole Adams", "email": "cole.adams@pulsegrid.example", "title": "BDR Team Lead", "persona_role": "champion", "last_engaged_date": "2026-12-20", "hubspot_contact_id": "200001024"},
+
+  {"id": "CON-025", "account_id": "ACC-011", "name": "Priyanka Shah", "email": "priyanka.shah@kestrelcommerce.example", "title": "Operations Manager", "persona_role": "champion", "last_engaged_date": "2026-12-12", "hubspot_contact_id": "200001025"},
+  {"id": "CON-026", "account_id": "ACC-011", "name": "Leo Morales", "email": "leo.morales@kestrelcommerce.example", "title": "Account Executive", "persona_role": "power_user", "last_engaged_date": "2026-12-11", "hubspot_contact_id": "200001026"},
+
+  {"id": "CON-027", "account_id": "ACC-012", "name": "Megan Foster", "email": "megan.foster@brightlinestaffing.example", "title": "Recruiting Operations Lead", "persona_role": "admin", "last_engaged_date": "2026-12-10", "hubspot_contact_id": "200001027"}
+]
